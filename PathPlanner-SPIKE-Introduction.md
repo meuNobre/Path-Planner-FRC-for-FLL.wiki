@@ -6,15 +6,11 @@ The idea came from the PathPlanner used in FRC, which is a reference when it com
 
 The proposal is simple: allow any team — even with little programming experience — to visually create autonomous paths, automatically generate Python code, and run it on the robot with precision, all without relying on trial-and-error to manually place blocks or tweak coordinates.
 
----
-
 ## What problem are we trying to solve?
 
 Anyone who has programmed SPIKE Prime autonomous routines knows how common it is to use commands like “go forward 20cm,” “turn 90°,” or “go back,” and to adjust those values many times until the robot gets it right. It’s tiring, time-consuming, and often unreliable. A tiny misalignment can ruin an entire round’s score.
 
 PathPlanner SPIKE aims to change that workflow by offering a new way to create autonomous paths: you draw it on the screen, and the code is ready to run.
-
----
 
 ## What can the project do today?
 
@@ -29,8 +25,6 @@ Right now, the project already allows:
 - Saving and loading paths to edit later.
 
 The system is still under constant improvement, but it can already be used by teams who want to try a more accurate and modern way to program autonomous routines.
-
----
 
 ## What’s next?
 
@@ -50,8 +44,6 @@ Several features are planned for upcoming versions:
 
 All ideas are being tracked openly on GitHub, so the community can follow progress and contribute.
 
----
-
 ## Project structure
 
 So far, the project is divided into two main components:
@@ -64,16 +56,12 @@ The code that runs on the robot, responsible for interpreting the trajectory, ca
 
 They communicate through `.py` files that are transferred to the SPIKE hub.
 
----
-
 ## Will it be a web or desktop app?
 
 This is still an open question.  
 Currently, it’s being developed as a web app because it’s easy to access — any team can open it in a browser and use it. However, there are plans to explore a more advanced desktop version in the future, similar to FRC’s PathPlanner, with more control and native features.
 
 The community can help guide this decision based on their needs, feedback, and experiences.
-
----
 
 ## How can I contribute?
 
